@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+storage/
+
+# Customer exports contain personal data — never commit them
+*.xlsx
+
+# ...except the blank report template (no personal data), which the admin export fills in
+!src/server/templates/*.xlsx

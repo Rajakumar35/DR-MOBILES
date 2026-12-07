@@ -1,0 +1,56 @@
+{
+  "name": "drmobiles-sscomputers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DR MOBILES + S.S. COMPUTERS \u2014 e-commerce platform, admin control center and DR Assist",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "vercel-build": "tsx scripts/migrate.ts && tsx scripts/import-initial-data.ts && next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:seed-admin": "tsx scripts/create-admin.ts",
+    "db:seed-catalog-structure": "tsx scripts/seed-structure.ts",
+    "worker": "tsx scripts/worker.ts",
+    "test": "vitest run",
+    "db:seed-inventory": "tsx scripts/seed-inventory.ts",
+    "admins:provision": "tsx scripts/provision-admins.ts",
+    "db:export-initial": "tsx scripts/export-initial-data.ts",
+    "db:import-initial": "tsx scripts/import-initial-data.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0",
+    "@node-rs/argon2": "^2.0.2",
+    "@vercel/blob": "2.9.0",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.2",
+    "next": "^16.4.6",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "three": "0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/pdfkit": "^0.17.7",
+    "@types/pg": "^8.23.1",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "0.187.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
